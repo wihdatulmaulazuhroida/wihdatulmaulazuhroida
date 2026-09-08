@@ -32,6 +32,4 @@ I am a **Data Extraction & Web Scraping Specialist** based in Indonesia. With a 
 If you need custom data extraction for your business, feel free to reach out. I am open to remote jobs and freelance projects!
 
 * **Email:** maulazuhroidawihdatul@gmail.com
-* **Upwork/Fiverr:** [Link Profil Kamu jika sudah ada]
-* **LinkedIn:** [Link LinkedIn Kamu]
 
